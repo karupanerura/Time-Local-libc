@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Time-Local-libc/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Time-Local-libc/actions)
 # NAME
 
 Time::Local::libc - It's new $module
